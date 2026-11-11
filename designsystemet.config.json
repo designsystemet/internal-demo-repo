@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/@digdir/designsystemet/dist/config.schema.json",
+  "output": [
+    { "type": "css", "dir": "./designsystemet" },
+    { "type": "types", "dir": "./designsystemet" }
+  ],
+  "themes": {
+    "acme": {
+      "colors": {
+        "accent": "#5B3FA0",
+        "neutral": "#24272B",
+        "brand1": "#0D7A5F",
+        "brand2": "#E5AA20"
+      },
+      "borderRadius": 4,
+      "typography": {
+        "fontFamily": "Inter"
+      }
+    }
+  }
+}

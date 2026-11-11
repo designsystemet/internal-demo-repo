@@ -1,0 +1,12 @@
+/**
+ * Using a Designsystemet component as it is.
+ *
+ * Nothing is changed, but the class still has to be here: `composes` is
+ * what brings Designsystemet's CSS into the stylesheet and gives it a class
+ * name of its own.
+ */
+@layer acme.components {
+  .alert {
+    composes: ds-alert from '@digdir/designsystemet-css';
+  }
+}

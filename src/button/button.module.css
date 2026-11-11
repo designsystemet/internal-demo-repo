@@ -1,0 +1,23 @@
+/**
+ * Extending a Designsystemet component.
+ *
+ * `composes` gives `.button` everything `ds-button` has, so this file only
+ * holds what is different. Prefer setting the component tokens (--dsc-*) over
+ * overwriting properties: hover, focus and the variants keep working, since
+ * Designsystemet reads the same tokens.
+ *
+ * All --dsc-button-* tokens:
+ * https://github.com/digdir/designsystemet/blob/main/packages/css/src/button.css
+ */
+@layer acme.components {
+  .button {
+    composes: ds-button from '@digdir/designsystemet-css';
+    font-weight: var(--ds-font-weight-semibold);
+
+    /* A variant of your own */
+    &[data-shape='pill'] {
+      --dsc-button-border-radius: var(--ds-border-radius-full);
+      --dsc-button-padding: var(--ds-size-2) var(--ds-size-6);
+    }
+  }
+}

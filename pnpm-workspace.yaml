@@ -1,0 +1,15 @@
+# Not a monorepo: this file only holds pnpm settings.
+# https://pnpm.io/settings
+
+# Only install package versions that have been public for 3 days,
+# which gives the ecosystem time to catch compromised releases.
+minimumReleaseAge: 4320
+minimumReleaseAgeExclude:
+  - "@digdir/*"
+
+# Packages that are allowed to run install scripts.
+allowBuilds:
+  "@biomejs/biome": true
+  "@parcel/watcher": true
+  esbuild: true
+  style-dictionary: true
